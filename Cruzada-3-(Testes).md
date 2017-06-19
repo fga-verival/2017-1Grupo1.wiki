@@ -239,9 +239,6 @@ No código-fonte do projeto, contrato é descrito na classe Contract.
 
 ## Níveis
 
-- Teste unitário
-   - Localização de defeitos
-   - Garantir qualidade de software
 - Teste de aceitação
    - Avaliar qualidade e garantir conformidade
 - Teste de integração(Regressão)
