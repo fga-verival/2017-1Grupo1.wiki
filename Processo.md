@@ -23,6 +23,13 @@
 | V&V | Verificação & Validação de _Software_ |
 | XP | _eXtreme Programming_ |
 
+## Referências Bibliográficas
+
+1. [Bartié, Alexandre. Garantia de Qualidade de _Software_. (2002) _Gulf Professional Publishing_](https://www.saraiva.com.br/garantia-de-qualidade-de-software-117097.html?pac_id=123134)
+1. [Falbo, Ricardo A. Uma Ontologia de Qualidade de _Software_. (2014) Universidade Federal do Espírito Santo  (UFES)](https://www.researchgate.net/profile/Ricardo_Falbo/publication/238130316_Uma_Ontologia_de_Qualidade_de_Software/links/5499437c0cf2d6581aafe8f6.pdf)
+1. [Murta, Leonardo G. P. Gerência de Configuração no Desenvolvimento Baseado em Componentes. (2006) Universidade Federal do Rio de Janeiro (UFRJ)](https://reuse.cos.ufrj.br/prometeus/publicacoes/odyssey-scm.pdf)
+1. [Nardi, Julio C. & Falbo, Ricard A. Uma Ontologia de Requisitos de _Software_. (2006) Universidade Federal do Espírito Santo (UFES)](https://pdfs.semanticscholar.org/7b08/d64eedd591eaa58122f65c223540f6e66d37.pdf)
+1. [Sayão, Miriam & Leite, Julio C. S. P. Rastreabilidade de Requisitos. (2005) Revista de Informática Teórica e Aplicada (RITA)](http://www-di.inf.puc-rio.br/~julio/rastreabilidade5.pdf)
 
 # Processo - Doc&Code
 
