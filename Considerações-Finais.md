@@ -1,1 +1,3 @@
-TODO
+Em resumo, a partir de estudos realizados e pesquisas nas áreas de Engenharia de Requisitos, Gestão de Projetos e Verificação e Validação, o processo apresentado é um recurso de rastreabilidade entre o código-fonte do projeto e seus requisitos. 
+
+O processo Doc&Code possui características notórias: conformidade, eficiência e facilidade. Elas estão relacionadas à rastreabilidade de requisitos e código-fonte, contextos diversos e execução e manutenção. Existem seis processos abrangidos no macro-processo Doc&Code: Planejar, Preparar, Manter Requisitos, Manter Código-Fonte, Rastrear e Artefatos, cada um deles apresenta objetivos específicos que contribuem para alcançar o objetivo geral do processo Doc&Code.
