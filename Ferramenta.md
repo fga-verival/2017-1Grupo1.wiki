@@ -77,16 +77,16 @@ repoName = ''
 
 Com a informação acima, recomenda-se executar o script com umas das opções abaixo:
 
-**Opção 1**
+**[Recomendado] Opção 1**
+* Configure o caminho onde o relatório será gerado (raiz do diretório da wiki do seu projeto) alterando a variável ````dirPath````
+````python
+dirPath = 'caminho_diretorio.wiki/'
+````
+
+**Opção 2**
 * Copie o arquivo DocAndCode.py para a raiz do diretório da wiki do seu projeto
 * Execute o script:
 ````$ python3 DocAndCode.py````
-
-**Opção 2**
-* Configure o caminho onde o relatório será gerado (raiz do diretório da wiki do seu projeto) alterando a variável ````reportDir````
-````python
-reportDir = 'caminho_diretorio.wiki/Report'
-````
 
 **Opção 3**
 * Execute o script:
@@ -105,6 +105,7 @@ Após a execução do script é gerada a seguinte estrutura de arquivos:
     └── issue_2.md
     └── issue_3.md
     └── issue_4.md
+    └── ...
 ````
 
 Onde o arquivo ````DocAndCode.md```` contém a referência para todos os relatórios individuais.
