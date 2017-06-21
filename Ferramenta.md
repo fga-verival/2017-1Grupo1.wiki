@@ -71,7 +71,7 @@ repoName = ''
 
 #### [Atenção] Leia antes de executar o script
 > Ao executar o script são gerados o arquivo ````DocAndCode.md```` e o diretório ````Report/````
-
+>
 > * ````DocAndCode.md````: Arquivo que contém o link para o relatório individual de cada _issue_ do repositório
 > * ````Report/````: Diretório que contém os arquivos com o relatório de cada _issue_
 
@@ -105,7 +105,7 @@ Após a execução do script é gerada a seguinte estrutura de arquivos:
     └── issue_2.md
     └── issue_3.md
     └── issue_4.md
-```
+````
 
 Onde o arquivo ````DocAndCode.md```` contém a referência para todos os relatórios individuais.
 Já o diretório ````Report/```` contém o relatório de cada uma das issues sendo um arquivo para cada issue, o nome do arquivo é composto pelo prefixo ````issue_```` + o id da issue.
