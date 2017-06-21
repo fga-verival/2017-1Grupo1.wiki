@@ -112,6 +112,11 @@ Já o diretório ````Report/```` contém o relatório de cada uma das issues sen
 
 #### Exemplos
 
+### Relatório Doc&Code
+
 ![Exemplo de arquivo DocAndCode.md](imagens/docandcodemd.png)
 
+----
+
+### Relatório da Issue
 ![Exemplo de arquivo issue_id.md](imagens/issue_report.png)
